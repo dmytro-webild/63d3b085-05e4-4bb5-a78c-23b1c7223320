@@ -19,8 +19,7 @@ export default function ContactPage() {
 
   const footerColumns = [
     {
-      title: "Product",
-      items: [
+      title: "Product",      items: [
         { label: "Features", href: "#features" },
         { label: "Compare Prices", href: "#compare" },
         { label: "Top Products", href: "#products" },
@@ -28,8 +27,7 @@ export default function ContactPage() {
       ],
     },
     {
-      title: "Company",
-      items: [
+      title: "Company",      items: [
         { label: "About Us", href: "/about" },
         { label: "Newsroom", href: "#newsroom" },
         { label: "Careers", href: "#careers" },
@@ -37,8 +35,7 @@ export default function ContactPage() {
       ],
     },
     {
-      title: "Support",
-      items: [
+      title: "Support",      items: [
         { label: "Contact Us", href: "/contact" },
         { label: "Help Center", href: "#help" },
         { label: "Privacy Policy", href: "#privacy" },
@@ -46,8 +43,7 @@ export default function ContactPage() {
       ],
     },
     {
-      title: "Connect",
-      items: [
+      title: "Connect",      items: [
         { label: "Email", href: "mailto:hello@flash.tech" },
         { label: "Twitter", href: "https://twitter.com" },
         { label: "LinkedIn", href: "https://linkedin.com" },
@@ -63,7 +59,7 @@ export default function ContactPage() {
       borderRadius="pill"
       contentWidth="mediumLarge"
       sizing="mediumLargeSizeMediumTitles"
-      background="aurora"
+      background="circleGradient"
       cardStyle="solid"
       primaryButtonStyle="primary-glow"
       secondaryButtonStyle="glass"
@@ -85,8 +81,8 @@ export default function ContactPage() {
           tag="Contact Support"
           tagIcon={Send}
           tagAnimation="slide-up"
-          background={{ variant: "aurora" }}
-          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-modern-ai-powered-shopping-comparison--1773123364027-804d3c84.png?_wi=2"
+          background={{ variant: "plain" }}
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-modern-ai-powered-shopping-comparison--1773123364027-804d3c84.png"
           imageAlt="Contact Flash support team"
           imagePosition="right"
           buttons={[
