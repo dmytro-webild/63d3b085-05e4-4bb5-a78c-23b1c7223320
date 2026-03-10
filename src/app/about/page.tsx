@@ -88,7 +88,7 @@ export default function AboutPage() {
           description="At Flash"
           subdescription="We believe in transparency and smart choices"
           icon={BarChart3}
-          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-detailed-product-research-and-analytic-1773123364779-958426e3.png"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-detailed-product-research-and-analytic-1773123364779-958426e3.png?_wi=3"
           imageAlt="Our mission and vision for smart shopping"
           mediaAnimation="slide-up"
           useInvertedBackground={false}
