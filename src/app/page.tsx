@@ -11,7 +11,7 @@ import MetricCardOne from "@/components/sections/metrics/MetricCardOne";
 import TestimonialCardSixteen from "@/components/sections/testimonial/TestimonialCardSixteen";
 import ContactCTA from "@/components/sections/contact/ContactCTA";
 import FooterBaseCard from "@/components/sections/footer/FooterBaseCard";
-import { Sparkles, TrendingUp, BarChart3, Zap, Fire, Package, Lightbulb, Users, Star, Mail } from "lucide-react";
+import { Sparkles, TrendingUp, BarChart3, Zap, Package, Lightbulb, Users, Star, Mail } from "lucide-react";
 
 export default function HomePage() {
   const navItems = [
@@ -24,8 +24,7 @@ export default function HomePage() {
 
   const footerColumns = [
     {
-      title: "Product",
-      items: [
+      title: "Product",      items: [
         { label: "Features", href: "#features" },
         { label: "Compare Prices", href: "#compare" },
         { label: "Top Products", href: "#products" },
@@ -33,8 +32,7 @@ export default function HomePage() {
       ],
     },
     {
-      title: "Company",
-      items: [
+      title: "Company",      items: [
         { label: "About Us", href: "/about" },
         { label: "Newsroom", href: "#newsroom" },
         { label: "Careers", href: "#careers" },
@@ -42,8 +40,7 @@ export default function HomePage() {
       ],
     },
     {
-      title: "Support",
-      items: [
+      title: "Support",      items: [
         { label: "Contact Us", href: "/contact" },
         { label: "Help Center", href: "#help" },
         { label: "Privacy Policy", href: "#privacy" },
@@ -51,8 +48,7 @@ export default function HomePage() {
       ],
     },
     {
-      title: "Connect",
-      items: [
+      title: "Connect",      items: [
         { label: "Email", href: "mailto:hello@flash.tech" },
         { label: "Twitter", href: "https://twitter.com" },
         { label: "LinkedIn", href: "https://linkedin.com" },
@@ -68,7 +64,7 @@ export default function HomePage() {
       borderRadius="pill"
       contentWidth="mediumLarge"
       sizing="mediumLargeSizeMediumTitles"
-      background="aurora"
+      background="circleGradient"
       cardStyle="solid"
       primaryButtonStyle="primary-glow"
       secondaryButtonStyle="glass"
@@ -90,8 +86,8 @@ export default function HomePage() {
           tag="AI-Powered Comparison"
           tagIcon={Sparkles}
           tagAnimation="slide-up"
-          background={{ variant: "aurora" }}
-          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-modern-ai-powered-shopping-comparison--1773123364027-804d3c84.png?_wi=1"
+          background={{ variant: "plain" }}
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-modern-ai-powered-shopping-comparison--1773123364027-804d3c84.png"
           imageAlt="Flash AI shopping comparison dashboard"
           imagePosition="right"
           buttons={[
@@ -112,7 +108,7 @@ export default function HomePage() {
           description="Smart Research"
           subdescription="Comprehensive Product Intelligence"
           icon={BarChart3}
-          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-detailed-product-research-and-analytic-1773123364779-958426e3.png?_wi=1"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-detailed-product-research-and-analytic-1773123364779-958426e3.png"
           imageAlt="Product analysis and research dashboard"
           mediaAnimation="slide-up"
           useInvertedBackground={false}
@@ -128,33 +124,13 @@ export default function HomePage() {
           tagAnimation="slide-up"
           features={[
             {
-              id: "1",
-              title: "Real-Time Price Tracking",
-              description: "Monitor price changes across retailers in real-time. Get instant alerts when prices drop on your favorite products.",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-real-time-price-tracking-feature-inter-1773123365595-2e5d8a1c.png?_wi=1",
-              imageAlt: "Real-time price tracking interface",
-            },
+              id: "1",              title: "Real-Time Price Tracking",              description: "Monitor price changes across retailers in real-time. Get instant alerts when prices drop on your favorite products.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-real-time-price-tracking-feature-inter-1773123365595-2e5d8a1c.png",              imageAlt: "Real-time price tracking interface"},
             {
-              id: "2",
-              title: "Multi-Store Comparison",
-              description: "Compare products from multiple retailers simultaneously. Find the best deal without visiting multiple websites.",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-multi-store-product-comparison-interfa-1773123364200-54691b3d.png?_wi=1",
-              imageAlt: "Multi-store price comparison",
-            },
+              id: "2",              title: "Multi-Store Comparison",              description: "Compare products from multiple retailers simultaneously. Find the best deal without visiting multiple websites.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-multi-store-product-comparison-interfa-1773123364200-54691b3d.png",              imageAlt: "Multi-store price comparison"},
             {
-              id: "3",
-              title: "Detailed Product Insights",
-              description: "Access comprehensive product analysis including specifications, reviews, and availability across different platforms.",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-comprehensive-product-insights-dashboa-1773123366082-4d1340cc.png?_wi=1",
-              imageAlt: "Detailed product information dashboard",
-            },
+              id: "3",              title: "Detailed Product Insights",              description: "Access comprehensive product analysis including specifications, reviews, and availability across different platforms.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-comprehensive-product-insights-dashboa-1773123366082-4d1340cc.png",              imageAlt: "Detailed product information dashboard"},
             {
-              id: "4",
-              title: "Smart Recommendations",
-              description: "Get AI-powered product recommendations based on your search history and preferences. Discover similar products at better prices.",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/an-ai-powered-product-recommendation-eng-1773123364062-7e041efa.png?_wi=1",
-              imageAlt: "AI-powered product recommendations",
-            },
+              id: "4",              title: "Smart Recommendations",              description: "Get AI-powered product recommendations based on your search history and preferences. Discover similar products at better prices.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/an-ai-powered-product-recommendation-eng-1773123364062-7e041efa.png",              imageAlt: "AI-powered product recommendations"},
           ]}
           gridVariant="four-items-2x2-equal-grid"
           animationType="slide-up"
@@ -170,53 +146,23 @@ export default function HomePage() {
           title="Top Researched Products"
           description="Most searched products by our users across all categories"
           tag="Trending Now"
-          tagIcon={Fire}
+          tagIcon={Star}
           tagAnimation="slide-up"
           products={[
             {
-              id: "1",
-              name: "Foxtale Niacinamide Clarifying Serum",
-              price: "₹1,499",
-              variant: "Premium Skincare",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-professional-product-photo-of-a-premiu-1773123363917-a1b2fcbc.png?_wi=1",
-              imageAlt: "Foxtale Niacinamide Serum",
-              isFavorited: false,
+              id: "1",              name: "Foxtale Niacinamide Clarifying Serum",              price: "₹1,499",              variant: "Premium Skincare",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-professional-product-photo-of-a-premiu-1773123363917-a1b2fcbc.png",              imageAlt: "Foxtale Niacinamide Serum",              isFavorited: false,
             },
             {
-              id: "2",
-              name: "Cetaphil Gentle Skin Cleanser",
-              price: "₹380",
-              variant: "Face Care",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-professional-product-shot-of-a-cetaphi-1773123362149-91a32a22.png?_wi=1",
-              imageAlt: "Cetaphil Cleanser",
-              isFavorited: false,
+              id: "2",              name: "Cetaphil Gentle Skin Cleanser",              price: "₹380",              variant: "Face Care",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-professional-product-shot-of-a-cetaphi-1773123362149-91a32a22.png",              imageAlt: "Cetaphil Cleanser",              isFavorited: false,
             },
             {
-              id: "3",
-              name: "Beauty Of Joseon Relief Sun Aqua-Fresh Rice B5",
-              price: "₹999",
-              variant: "Sunscreen SPF50",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-product-photography-of-beauty-of-joseo-1773123364214-2e1d12c0.png?_wi=1",
-              imageAlt: "Beauty Of Joseon Sunscreen",
-              isFavorited: false,
+              id: "3",              name: "Beauty Of Joseon Relief Sun Aqua-Fresh Rice B5",              price: "₹999",              variant: "Sunscreen SPF50",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-product-photography-of-beauty-of-joseo-1773123364214-2e1d12c0.png",              imageAlt: "Beauty Of Joseon Sunscreen",              isFavorited: false,
             },
             {
-              id: "4",
-              name: "Premium Wireless Earbuds",
-              price: "₹2,499",
-              variant: "Noise Cancelling",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/premium-wireless-earbuds-with-noise-canc-1773123362889-491eb201.png?_wi=1",
-              imageAlt: "Premium Wireless Earbuds",
-              isFavorited: false,
+              id: "4",              name: "Premium Wireless Earbuds",              price: "₹2,499",              variant: "Noise Cancelling",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/premium-wireless-earbuds-with-noise-canc-1773123362889-491eb201.png",              imageAlt: "Premium Wireless Earbuds",              isFavorited: false,
             },
             {
-              id: "5",
-              name: "Professional Running Shoes",
-              price: "₹3,999",
-              variant: "Sport Performance",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/professional-running-shoes-displayed-on--1773123362605-42b4f896.png?_wi=1",
-              imageAlt: "Professional Running Shoes",
-              isFavorited: false,
+              id: "5",              name: "Professional Running Shoes",              price: "₹3,999",              variant: "Sport Performance",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/professional-running-shoes-displayed-on--1773123362605-42b4f896.png",              imageAlt: "Professional Running Shoes",              isFavorited: false,
             },
           ]}
           gridVariant="uniform-all-items-equal"
@@ -238,25 +184,13 @@ export default function HomePage() {
           tagAnimation="slide-up"
           metrics={[
             {
-              id: "1",
-              value: "4",
-              title: "Million+",
-              description: "Products researched across retailers",
-              icon: Package,
+              id: "1",              value: "4",              title: "Million+",              description: "Products researched across retailers",              icon: Package,
             },
             {
-              id: "2",
-              value: "12",
-              title: "Million+",
-              description: "Insights generated for users",
-              icon: Lightbulb,
+              id: "2",              value: "12",              title: "Million+",              description: "Insights generated for users",              icon: Lightbulb,
             },
             {
-              id: "3",
-              value: "50",
-              title: "Thousand+",
-              description: "Daily active users",
-              icon: Users,
+              id: "3",              value: "50",              title: "Thousand+",              description: "Daily active users",              icon: Users,
             },
           ]}
           gridVariant="uniform-all-items-equal"
@@ -275,37 +209,17 @@ export default function HomePage() {
           tagAnimation="slide-up"
           testimonials={[
             {
-              id: "1",
-              name: "Priya Sharma",
-              role: "Regular Shopper",
-              company: "Delhi",
-              rating: 5,
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-professional-portrait-photo-of-an-indi-1773123361720-56a521e9.png",
-            },
+              id: "1",              name: "Priya Sharma",              role: "Regular Shopper",              company: "Delhi",              rating: 5,
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-professional-portrait-photo-of-an-indi-1773123361720-56a521e9.png"},
             {
-              id: "2",
-              name: "Rajesh Kumar",
-              role: "Budget Conscious",
-              company: "Mumbai",
-              rating: 5,
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-professional-portrait-photo-of-an-indi-1773123361975-e35a36c2.png",
-            },
+              id: "2",              name: "Rajesh Kumar",              role: "Budget Conscious",              company: "Mumbai",              rating: 5,
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-professional-portrait-photo-of-an-indi-1773123361975-e35a36c2.png"},
             {
-              id: "3",
-              name: "Anjali Patel",
-              role: "Fashion Enthusiast",
-              company: "Bangalore",
-              rating: 5,
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-professional-portrait-photo-of-an-indi-1773123362788-f609057c.png",
-            },
+              id: "3",              name: "Anjali Patel",              role: "Fashion Enthusiast",              company: "Bangalore",              rating: 5,
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-professional-portrait-photo-of-an-indi-1773123362788-f609057c.png"},
             {
-              id: "4",
-              name: "Vikram Singh",
-              role: "Tech Savvy",
-              company: "Pune",
-              rating: 5,
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-professional-portrait-photo-of-an-indi-1773123361960-b6fd6d7f.png",
-            },
+              id: "4",              name: "Vikram Singh",              role: "Tech Savvy",              company: "Pune",              rating: 5,
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-professional-portrait-photo-of-an-indi-1773123361960-b6fd6d7f.png"},
           ]}
           kpiItems={[
             { value: "95%", label: "User Satisfaction Rate" },
