@@ -91,7 +91,7 @@ export default function HomePage() {
           tagIcon={Sparkles}
           tagAnimation="slide-up"
           background={{ variant: "aurora" }}
-          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-modern-ai-powered-shopping-comparison--1773123364027-804d3c84.png"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-modern-ai-powered-shopping-comparison--1773123364027-804d3c84.png?_wi=1"
           imageAlt="Flash AI shopping comparison dashboard"
           imagePosition="right"
           buttons={[
@@ -112,7 +112,7 @@ export default function HomePage() {
           description="Smart Research"
           subdescription="Comprehensive Product Intelligence"
           icon={BarChart3}
-          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-detailed-product-research-and-analytic-1773123364779-958426e3.png"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-detailed-product-research-and-analytic-1773123364779-958426e3.png?_wi=1"
           imageAlt="Product analysis and research dashboard"
           mediaAnimation="slide-up"
           useInvertedBackground={false}
@@ -131,28 +131,28 @@ export default function HomePage() {
               id: "1",
               title: "Real-Time Price Tracking",
               description: "Monitor price changes across retailers in real-time. Get instant alerts when prices drop on your favorite products.",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-real-time-price-tracking-feature-inter-1773123365595-2e5d8a1c.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-real-time-price-tracking-feature-inter-1773123365595-2e5d8a1c.png?_wi=1",
               imageAlt: "Real-time price tracking interface",
             },
             {
               id: "2",
               title: "Multi-Store Comparison",
               description: "Compare products from multiple retailers simultaneously. Find the best deal without visiting multiple websites.",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-multi-store-product-comparison-interfa-1773123364200-54691b3d.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-multi-store-product-comparison-interfa-1773123364200-54691b3d.png?_wi=1",
               imageAlt: "Multi-store price comparison",
             },
             {
               id: "3",
               title: "Detailed Product Insights",
               description: "Access comprehensive product analysis including specifications, reviews, and availability across different platforms.",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-comprehensive-product-insights-dashboa-1773123366082-4d1340cc.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-comprehensive-product-insights-dashboa-1773123366082-4d1340cc.png?_wi=1",
               imageAlt: "Detailed product information dashboard",
             },
             {
               id: "4",
               title: "Smart Recommendations",
               description: "Get AI-powered product recommendations based on your search history and preferences. Discover similar products at better prices.",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/an-ai-powered-product-recommendation-eng-1773123364062-7e041efa.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/an-ai-powered-product-recommendation-eng-1773123364062-7e041efa.png?_wi=1",
               imageAlt: "AI-powered product recommendations",
             },
           ]}
@@ -178,7 +178,7 @@ export default function HomePage() {
               name: "Foxtale Niacinamide Clarifying Serum",
               price: "₹1,499",
               variant: "Premium Skincare",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-professional-product-photo-of-a-premiu-1773123363917-a1b2fcbc.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-professional-product-photo-of-a-premiu-1773123363917-a1b2fcbc.png?_wi=1",
               imageAlt: "Foxtale Niacinamide Serum",
               isFavorited: false,
             },
@@ -187,7 +187,7 @@ export default function HomePage() {
               name: "Cetaphil Gentle Skin Cleanser",
               price: "₹380",
               variant: "Face Care",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-professional-product-shot-of-a-cetaphi-1773123362149-91a32a22.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-professional-product-shot-of-a-cetaphi-1773123362149-91a32a22.png?_wi=1",
               imageAlt: "Cetaphil Cleanser",
               isFavorited: false,
             },
@@ -196,7 +196,7 @@ export default function HomePage() {
               name: "Beauty Of Joseon Relief Sun Aqua-Fresh Rice B5",
               price: "₹999",
               variant: "Sunscreen SPF50",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-product-photography-of-beauty-of-joseo-1773123364214-2e1d12c0.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-product-photography-of-beauty-of-joseo-1773123364214-2e1d12c0.png?_wi=1",
               imageAlt: "Beauty Of Joseon Sunscreen",
               isFavorited: false,
             },
@@ -205,7 +205,7 @@ export default function HomePage() {
               name: "Premium Wireless Earbuds",
               price: "₹2,499",
               variant: "Noise Cancelling",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/premium-wireless-earbuds-with-noise-canc-1773123362889-491eb201.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/premium-wireless-earbuds-with-noise-canc-1773123362889-491eb201.png?_wi=1",
               imageAlt: "Premium Wireless Earbuds",
               isFavorited: false,
             },
@@ -214,7 +214,7 @@ export default function HomePage() {
               name: "Professional Running Shoes",
               price: "₹3,999",
               variant: "Sport Performance",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/professional-running-shoes-displayed-on--1773123362605-42b4f896.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/professional-running-shoes-displayed-on--1773123362605-42b4f896.png?_wi=1",
               imageAlt: "Professional Running Shoes",
               isFavorited: false,
             },
