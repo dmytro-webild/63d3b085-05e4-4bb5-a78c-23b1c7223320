@@ -86,7 +86,7 @@ export default function ContactPage() {
           tagIcon={Send}
           tagAnimation="slide-up"
           background={{ variant: "aurora" }}
-          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-modern-ai-powered-shopping-comparison--1773123364027-804d3c84.png"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AijaYo9yjNnm6nAW2ARJpxKGig/a-modern-ai-powered-shopping-comparison--1773123364027-804d3c84.png?_wi=2"
           imageAlt="Contact Flash support team"
           imagePosition="right"
           buttons={[
